@@ -2,8 +2,8 @@
 
 - **Fecha:** 2 de diciembre de 2026
 - **Proyecto:** TurbineH
-- **Scrum Master:** [Indicar nombre]
-- **Product Owner:** [Indicar nombre]
+- **Scrum Master:** Sergio Ruiz Navas
+- **Product Owner:** Loretta Martín
 - **Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
 
 ---
@@ -24,9 +24,9 @@ En esta primera reunión hemos puesto en común el trabajo necesario para la Ent
 
 También hemos establecido los principales roles dentro del equipo:
 
-- [Nombre del Scrum Master] asumirá el rol de Scrum Master y se encargará de facilitar la organización del equipo, resolver los bloqueos que puedan aparecer y realizar un seguimiento general del sprint.
+- Sergio Ruiz Navas asumirá el rol de Scrum Master y se encargará de facilitar la organización del equipo, resolver los bloqueos que puedan aparecer y realizar un seguimiento general del sprint.
 
-- [Nombre del Product Owner] actuará como Product Owner, encargándose de revisar las prioridades, tener claras todas las tareas necesarias para la entrega y asegurar que los artefactos cumplen con lo solicitado.
+- Loretta Martín actuará como Product Owner, encargándose de revisar las prioridades, tener claras todas las tareas necesarias para la entrega y asegurar que los artefactos cumplen con lo solicitado.
 
 Más allá de estos roles de gestión, todos los miembros participaremos activamente en el desarrollo técnico y documental del Sprint 1.
 
