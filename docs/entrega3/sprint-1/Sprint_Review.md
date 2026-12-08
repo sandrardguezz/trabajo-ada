@@ -3,8 +3,8 @@
 - **Proyecto**: TurbineH
 - **Inicio del Sprint**: 2 de diciembre de 2026
 - **Fin del Sprint**: 8 de diciembre de 2026
-- **Scrum Master**: [Indicar nombre]
-- **Product Owner**: [Indicar nombre]
+- **Scrum Master**: Sergio Ruiz Navas
+- **Product Owner**: Loretta Martín
 - **Equipo**: Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
 
 ## 1. Objetivo del Sprint
