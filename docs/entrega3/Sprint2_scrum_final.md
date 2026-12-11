@@ -1,5 +1,3 @@
----
-
 ## 4. Sprint 2
 
 ### 4.1 Duración
