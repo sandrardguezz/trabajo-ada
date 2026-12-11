@@ -128,5 +128,55 @@ De forma paralela, se puso en común la propuesta inicial de los dos primeros pa
 
 #### Seguimiento 3 - Revisión de cierre del Sprint
 
+En el seguimiento final se comprobó el estado de los artefactos desarrollados hasta el cierre del sprint (8 de diciembre de 2026). Se dio un avance sólido en los dos bloques de la interfaz gráfica en Penpot (completados aproximadamente al 50 %) y en la selección preliminar de los dos primeros patrones de diseño.
 
+Además, se verificó que la estructura inicial del manual de usuario sobre las primeras pantallas estaba guardada en local, acordando posponer su subida definitiva al repositorio de GitHub hasta consolidar el borrador y disponer de más capturas. Se reorganizaron las tareas pendientes para trasladarlas al **Sprint 2**.
+
+---
+
+### 3.7 Gestión del cambio durante el Sprint 1
+
+Durante el desarrollo del sprint no se produjeron cambios externos en los requisitos del sistema, pero sí fue necesario ajustar la organización y control de versiones de forma interna.
+
+En primer lugar, dado que el manual de usuario depende directamente de las pantallas de Penpot y todavía se encontraba en su estructura base sobre las primeras vistas, se decidió mantenerlo en local y posponer su subida al repositorio hasta contar con una versión más completa.
+
+En segundo lugar, al no completarse la propuesta de los 2 patrones de diseño restantes ni el nuevo diagrama de clases UML dentro del margen temporal del sprint, ambas tareas se reorganizaron para abordarse de forma prioritaria al inicio del Sprint 2 junto con la segunda mitad de las pantallas de Penpot y su unificación.
+
+---
+
+### 3.8 Estado final del Sprint 1
+
+Al finalizar el Sprint 1, el 8 de diciembre de 2026, se habían completado los siguientes elementos:
+
+- Selección y propuesta inicial de los 2 primeros patrones de diseño.
+- Primera mitad (50 %) de la interfaz gráfica en Penpot de los 2 bloques.
+- Estructura base e índice de apartados del manual de usuario.
+- Documentación Scrum del Sprint 1.
+
+Quedaron pendientes para el Sprint 2:
+
+- Selección y justificación de los 2 patrones de diseño restantes.
+- Elaboración del nuevo diagrama de clases UML con los patrones de diseño integrados.
+- Segunda mitad de las pantallas de Penpot, revisión completa de los casos de uso asociados y unificación estética y de navegación global.
+- Redacción final, incorporación de capturas definitivas y subida al repositorio del manual de usuario.
+
+Por tanto, el objetivo del Sprint 1 se consideró alcanzado de forma parcial y satisfactoria, dejando establecida una base sólida para finalizar los entregables en el segundo sprint.
+
+---
+
+### 3.9 Valoración del Sprint 1
+
+Entre los principales aspectos positivos del sprint a destacar, encontramos:
+
+- El reparto de tareas en paralelo permitió avanzar simultáneamente en patrones de diseño, interfaz gráfica y estructura documental sin bloqueos graves.
+- La definición temprana de una estética y tipografía comunes facilitó que los dos bloques de Penpot mantengan una línea visual coherente desde el inicio.
+- El uso del tablero de GitHub Projects ayudó a visualizar el estado real de cada tarea y a coordinar los apoyos entre compañeros.
+
+Las principales dificultades encontradas fueron:
+
+- El margen de tiempo reducido obligó a centrar los esfuerzos en sentar las bases estructurales y avanzar la mitad del diseño, trasladando el cierre completo y la unificación de los artefactos al Sprint 2.
+- La dependencia directa entre las pantallas de Penpot y el manual de usuario impidió cerrar y subir este último durante el Sprint 1 al requerir que los flujos visuales estuvieran más avanzados.
+
+---
+  
 
