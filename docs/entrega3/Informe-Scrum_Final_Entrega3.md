@@ -47,21 +47,86 @@ Aunque cada miembro tenía una responsabilidad principal, varios entregables dep
 
 ---
 
- ### 3.2 Objetivo del Sprint 1
+### 3.2 Objetivo del Sprint 1
 
- El objetivo principal del Sprint 1 fue organizar y repartir los artefactos correspondientes a la tercera entrega del sistema TurbineH entre todos los integrantes del equipo, estableciendo una base sólida y arrancando el desarrollo de los primeros entregables.
+El objetivo principal del Sprint 1 fue organizar y repartir los artefactos correspondientes a la tercera entrega del sistema TurbineH entre todos los integrantes del equipo, estableciendo una base sólida y arrancando el desarrollo de los primeros entregables.
 
- Durante este sprint se buscaba avanzar en:
+Durante este sprint se buscaba avanzar en:
 
- - La selección y justificación inicial de los patrones de diseño (de cara al nuevo diagrama de clases UML con un mínimo de 4 patrones incorporados).
- - La definición de la estructura visual común y primeras pantallas de la interfaz gráfica en Penpot (Bloque 1 y Bloque 2).
- - La preparación de la estructura base e índice de apartados del manual de usuario.
- - La elaboración de la documentación Scrum del Sprint 1 (Planning, Review y Retrospective).
+- La selección y justificación inicial de los patrones de diseño (de cara al nuevo diagrama de clases UML con un mínimo de 4 patrones incorporados).
+- La definición de la estructura visual común y primeras pantallas de la interfaz gráfica en Penpot (Bloque 1 y Bloque 2).
+- La preparación de la estructura base e índice de apartados del manual de usuario.
+- La elaboración de la documentación Scrum del Sprint 1 (Planning, Review y Retrospective).
 
 Respecto a la posible implementación del sistema con IA, al tratarse de un extra opcional, se acordó mantenerla en espera hasta finalizar todos los artefactos obligatorios.
 
 ---
 
 ### 3.3 Sprint Planning
+
+Al comienzo del Sprint 1, el 2 de diciembre de 2026, se realizó la planificación inicial del trabajo.
+
+Durante esta reunión se establecieron los roles de Scrum Master (Sergio Ruiz Navas) y Product Owner (Loretta Martín), se definieron las tareas prioritarias y estas se distribuyeron para trabajar en paralelo:
+
+| **Tarea** | **Responsable** | **Apoyo** |
+| --- | --- | --- |
+| Selección inicial y propuesta de 2 patrones de diseño | Loretta Martín | Adiel Rodríguez |
+| Selección inicial y propuesta de otros 2 patrones de diseño | Adiel Rodríguez | Loretta Martín |
+| Estructura base en Penpot y primer borrador de pantallas (Bloque 1) | Sergio Ruiz Navas | Robert Marian Mustafa |
+| Primer borrador de pantallas en Penpot (Bloque 2) | Hugo Trujillo | Telesforo Romero |
+| Creación de la estructura, índice y textos base del manual de usuario | Sandra Rodríguez | Sergio y Hugo |
+| Apoyo en Penpot (Bloque 2) y revisión inicial de casos de uso asociados | Telesforo Romero | Hugo Trujillo |
+| Documentación Scrum del Sprint 1 + Apoyo en Penpot | Robert Marian Mustafa | Sergio Ruiz Navas |
+
+Esta división permitió arrancar simultáneamente las distintas áreas de la entrega durante la primera semana, sabiendo que el Sprint 1 se centraría en las bases y los primeros borradores. En el caso de la interfaz gráfica, ambos bloques se iniciaron de forma paralela, quedando su cierre, la revisión completa de los casos de uso asociados y la unificación estética y de navegación global pendientes para completarlos en el **Sprint 2**.
+
+---
+
+### 3.4 Dependencias entre las tareas 
+
+Durante la planificación y ejecución del Sprint 1 se tuvieron en cuenta las dependencias directas entre los artefactos de la entrega:
+
+- **Patrones de diseño y Diagrama de clases UML**: El nuevo diagrama de clases UML no puede cerrarse de forma definitiva hasta acordar los 4 patrones de diseño y su encaje en la arquitectura de TurbineH.
+- **Bloques de Penpot y Revisión estética**: Los dos bloques funcionales de Penpot (desarrollados en paralelo) debían compartir pautas visuales, tipografía y navegación desde el inicio para garantizar una unificación estética coherente en el siguiente sprint.
+- **Interfaz gráfica (Penpot) y Manual de usuario**: El manual de usuario depende directamente de las pantallas y capturas definitivas de Penpot, por lo que en el Sprint 1 se planteó su estructura base dejando las capturas finales para el Sprint 2.
+
+El flujo general de trabajo seguido fue:
+
+**Bases comunes y primeros borradores** → **Selección de patrones y pantallas en Penpot** → **Diagrama de clases UML y cierre de pantallas** → **Manual de usuario completo con capturas**
+
+---
+
+### 3.5 Organización mediante GitHub
+
+Para organizar el proyecto se continuó utilizando el repositorio de GitHub de las entregas anteriores junto con el tablero de GitHub Projects asociado a TurbineH.
+
+El tablero permitió representar el estado de cada tarea del Sprint 1 y distinguir entre aquellas que estaban pendientes, en progreso y completadas.
+
+GitHub también se utilizó para almacenar la documentación en formato Markdown, registrar los cambios realizados y mantener un espacio común accesible para todo el equipo.
+
+---
+
+### 3.6 Seguimiento del Sprint 1
+
+Durante el Sprint 1 se realizaron tres puntos de seguimiento para comprobar la evolución del trabajo y coordinar las tareas dependientes entre los miembros del equipo.
+
+#### Seguimiento 1 - Inicio del Sprint y planificación
+
+En el primer seguimiento se realizó la planificación general del sprint. Se establecieron los roles de Scrum Master y Product Owner, se definieron los entregables prioritarios y se distribuyeron las tareas entre todos los miembros del equipo. 
+
+También, se actualizaron las tarjetas correspondientes en el tablero de GitHub Projects y se acordó arrancar en paralelo la selección de patrones de diseño, los dos bloques de Penpot y el esquema del manual de usuario.
+
+---
+
+#### Seguimiento 2 - Puesta en común de diseño y patrones
+
+Durante el segundo seguimiento se revisó el avance en las diferentes áreas. En el apartado de diseño se acordaron las pautas visuales y tipográficas comunes para mantener la coherencia entre el Bloque 1 y el Bloque 2 de Penpot, comenzando a estructurar los flujos principales de navegación.
+
+De forma paralela, se puso en común la propuesta inicial de los dos primeros patrones de diseño adecuados para el sistema TurbineH.
+
+---
+
+#### Seguimiento 3 - Revisión de cierre del Sprint
+
 
 
