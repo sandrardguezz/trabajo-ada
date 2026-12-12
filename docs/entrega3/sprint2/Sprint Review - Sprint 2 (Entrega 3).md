@@ -1,11 +1,11 @@
 # Sprint Review - Sprint 2 (Entrega 3)
 
-**Proyecto:** TurbineH  
-**Inicio del Sprint:** 9 de diciembre de 2026  
-**Fin del Sprint:** 14 de diciembre de 2026
-**Scrum Master:** Sergio Ruiz Navas  
-**Product Owner:** Loretta Martín  
-**Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
+- **Proyecto:** TurbineH  
+- **Inicio del Sprint:** 9 de diciembre de 2026  
+- **Fin del Sprint:** 14 de diciembre de 2026
+- **Scrum Master:** Sergio Ruiz Navas  
+- **Product Owner:** Loretta Martín  
+- **Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
 
 ---
 
@@ -15,7 +15,7 @@ El objetivo del Sprint 2 de la tercera entrega era finalizar el diseño de la ap
 
 Para ello, se había previsto completar la selección y justificación de los cuatro patrones de diseño, incorporarlos al nuevo diagrama UML de clases y finalizar los dos bloques de la interfaz gráfica en Penpot.
 
-También se tenía previsto avanzar en el manual de usuario, completar la documentación Scrum correspondiente a la tercera entrega y preparar las diapositivas y el guion para la exposición del 15 de diciembre.
+También se tenía previsto completar el manual de usuario, finalizar la documentación Scrum correspondiente a la tercera entrega y preparar las diapositivas y el guion para la exposición del 15 de diciembre.
 
 Al tratarse del último sprint, uno de los principales objetivos era asegurar que todos los artefactos fueran coherentes entre sí y con los requisitos y casos de uso realizados durante las entregas anteriores.
 
@@ -23,7 +23,7 @@ Al tratarse del último sprint, uno de los principales objetivos era asegurar qu
 
 ## 2. Seguimiento realizado durante el Sprint
 
-Durante el Sprint 2 se ha continuado trabajando en paralelo en las diferentes partes del diseño y la documentación, siguiendo la distribución de tareas establecida durante el Sprint Planning.
+Durante el Sprint 2 se ha continuado trabajando en paralelo en las diferentes partes del diseño y la documentación, siguiendo la distribución de tareas establecida durante el Sprint Planning y combinando el repositorio de GitHub y el tablero de GitHub Projects con la comunicación diaria por WhatsApp.
 
 ### Seguimiento 1. Organización del trabajo
 
@@ -63,6 +63,8 @@ Además, teniendo en cuenta las indicaciones del profesor durante la exposición
 
 Por último, se ha continuado con el cierre de la documentación, avanzando también en la elaboración del Informe Scrum final.
 
+Entre el 12 y el 14 de diciembre se completó el manual de usuario con las capturas definitivas de Penpot y se realizó una revisión conjunta de todos los artefactos para comprobar su coherencia global. Durante este proceso se combinaron el repositorio de GitHub, el tablero de GitHub Projects y el grupo de WhatsApp para compartir avances rápidos y resolver dudas. Finalmente, el 14 de diciembre se cerró el guion final, se unificó el Informe Scrum final y se preparó y ensayó la exposición del 15 de diciembre.
+
 ---
 
 ## 3. Trabajo completado
@@ -71,30 +73,26 @@ Durante el Sprint 2 se han realizado los siguientes avances respecto al trabajo 
 
 - Documentación de los patrones State y Observer, realizada por Loretta Martín.
 - Documentación de los patrones Strategy y Singleton, realizada por Adiel Rodríguez.
-- Elaboración de una primera versión del nuevo diagrama UML de clases incorporando los cuatro patrones de diseño, realizada por Adiel Rodríguez.
+- Elaboración del nuevo diagrama UML de clases incorporando los cuatro patrones de diseño, realizada por Adiel Rodríguez con revisión conjunta de Loretta Martín.
 - Finalización del diseño funcional del primer bloque de Penpot, a cargo de Sergio Ruiz Navas con el apoyo asignado de Robert Marian Mustafa.
 - Finalización del diseño funcional del segundo bloque de Penpot, a cargo de Hugo Trujillo con el apoyo asignado de Telesforo Romero.
-- Elaboración del Sprint Planning correspondiente al Sprint 2, realizado por Telesforo Romero.
-- Avance en la elaboración del Informe Scrum final de la tercera entrega, realizado por Robert Marian Mustafa, continuado por Telesforo.
-- Revisión inicial del material disponible para la preparación de las diapositivas, el guion y el manual de usuario por parte de Sandra Rodríguez.
+- Manual de usuario completo con las capturas definitivas de Penpot, realizado por Sandra Rodríguez.
+- Documentación Scrum del Sprint 2 completa e Informe Scrum final unificado, elaborados por Telesforo Romero y Robert Marian Mustafa.
+- Resúmenes detallados de ambos sprints, diapositivas, guion final y ensayo de la exposición del 15 de diciembre, coordinados por Sandra Rodríguez con todo el equipo.
 
 Los cuatro patrones de diseño se encuentran documentados en el repositorio de GitHub, incluyendo una explicación del problema que resuelve cada uno, su aplicación dentro de nuestro sistema y las ventajas y desventajas que supone su utilización.
 
-En cuanto al diagrama de clases, se dispone de una versión que incorpora los cuatro patrones seleccionados.
+En cuanto al diagrama de clases, se dispone de la versión definitiva incorporando los cuatro patrones seleccionados y conservando el diagrama de la segunda entrega para facilitar su comparación.
 
-Respecto a Penpot, se ha comunicado la finalización de los dos bloques funcionales, lo que permite avanzar en la revisión global de la interfaz y en la elaboración del manual de usuario.
+Respecto a Penpot, se ha completado y revisado el diseño funcional y la coherencia visual y de navegación de los dos bloques, junto con el PDF de la interfaz y sus casos de uso asociados y el manual de usuario definitivo.
 
 ---
 
-## 4. Trabajo pendiente de revisión
+## 4. Revisión conjunta y cierre final
 
-En primer lugar, será necesario comprobar que el nuevo diagrama UML de clases representa correctamente los cuatro patrones de diseño y que mantiene la coherencia con el resto de los modelos realizados durante las entregas anteriores.
+Las revisiones sobre el nuevo diagrama UML de clases, la coherencia visual y de navegación entre ambos bloques de Penpot, el PDF de casos de uso asociados, el manual de usuario y la documentación Scrum se completaron de forma conjunta antes del cierre del 14 de diciembre de 2026.
 
-Respecto al manual de usuario, su finalización está prevista durante el fin de semana, tal y como se estableció en el Sprint Planning, ya que depende directamente de las pantallas definitivas de Penpot.
-
-También queda pendiente completar y unificar el Informe Scrum final, terminar la documentación del Sprint 2 y cerrar las diapositivas y el guion de la exposición.
-
-Por último, será necesario comprobar que todos los artefactos definitivos se encuentran disponibles en el repositorio.
+Con ello se verificó que todos los artefactos mantienen coherencia con los requisitos y modelos de las entregas anteriores y que las versiones definitivas están disponibles en el repositorio de GitHub.
 
 ---
 
@@ -108,23 +106,17 @@ También se ha establecido que el nuevo diagrama de clases se incorpore al repos
 
 Respecto a la exposición, se ha propuesto dividir la explicación del nuevo UML, mostrando primero el diagrama completo y posteriormente cada uno de los patrones de forma individual para facilitar su visualización y comprensión.
 
-Otra de las decisiones ha sido ampliar la parte de Scrum durante la exposición. En la entrega anterior el profesor hizo hincapié en la necesidad de explicar mejor cómo nos habíamos organizado, por lo que Robert y Telesforo elaborarán un resumen más detallado de cada sprint para que Sandra pueda incorporarlo al guion.
+Otra de las decisiones ha sido ampliar la parte de Scrum durante la exposición. En la entrega anterior el profesor hizo hincapié en la necesidad de explicar mejor cómo nos habíamos organizado, por lo que Robert y Telesforo elaboraron un resumen más detallado de cada sprint para que Sandra pueda incorporarlo al guion.
 
-Estos resúmenes se realizarán de forma independiente al Informe Scrum final, ya que su finalidad será facilitar la explicación oral del trabajo realizado por cada integrante y de la organización general del equipo.
+Estos resúmenes se realizaron de forma independiente al Informe Scrum final, ya que su finalidad será facilitar la explicación oral del trabajo realizado por cada integrante y de la organización general del equipo.
 
 ---
 
 ## 6. Revisión del Sprint Goal
 
-El objetivo principal del Sprint 2 se ha alcanzado en gran medida en cuanto al desarrollo de los principales artefactos técnicos previstos.
+Al cierre del 14 de diciembre de 2026, el objetivo principal del Sprint 2 se ha alcanzado al 100%.
 
-Se dispone de la documentación de los cuatro patrones de diseño, una primera versión del nuevo diagrama UML de clases con los patrones incorporados y el diseño funcional de los dos bloques de la interfaz gráfica en Penpot, cuya finalización ha sido comunicada al equipo.
-
-Esto supone un avance importante respecto al primer sprint, en el que únicamente se disponía de la selección inicial de dos patrones y aproximadamente la mitad de las pantallas de Penpot.
-
-Sin embargo, todavía no podemos considerar completamente cerrada la tercera entrega, ya que quedan por confirmar algunas revisiones finales, completar el manual de usuario, unificar la documentación Scrum y terminar la preparación de la exposición.
-
-Por tanto, el objetivo se ha conseguido en gran parte respecto al desarrollo de los artefactos técnicos, aunque queda pendiente finalizar su integración, revisión y documentación antes de la exposición del 15 de diciembre.
+Se ha completado tanto el desarrollo técnico (los cuatro patrones de diseño, el nuevo diagrama UML de clases y los dos bloques unificados de la interfaz gráfica en Penpot junto con su PDF de casos de uso) como la parte documental y de presentación (manual de usuario con capturas definitivas, documentación Scrum completa, Informe Scrum final, guion final y ensayo general de la exposición). Todos los artefactos han sido revisados conjuntamente para garantizar su coherencia global antes de la exposición del 15 de diciembre. 
 
 ---
 
@@ -154,38 +146,22 @@ Otra dificultad ha sido coordinar la revisión de los dos bloques de Penpot, ya 
 
 También se ha detectado una dificultad a la hora de preparar el nuevo diagrama de clases para la exposición, debido al aumento del número de clases e interfaces que supone la incorporación de los patrones de diseño. Por ello, se ha planteado dividir su explicación en diferentes partes.
 
-Por último, ha sido necesario complementar el seguimiento realizado mediante GitHub con la comunicación interna del equipo, ya que algunos compañeros habían avanzado en sus tareas y compartido sus resultados por el grupo antes de incorporarlos al repositorio.
+Por último, aunque combinar GitHub, GitHub Projects y WhatsApp facilitó compartir avances rápidos y coordinar revisiones, fue necesario estar atentos para que el estado de las tareas en GitHub Projects y los archivos del repositorio reflejaran siempre los borradores compartidos por WhatsApp.
 
 ---
 
-## 9. Trabajo pendiente para el cierre de la entrega
+## 9. Cierre de la entrega
 
-Al tratarse del último sprint de la tercera entrega, el trabajo restante estará centrado en terminar la documentación, revisar los artefactos y preparar la exposición.
-
-Durante los días previos a la presentación será necesario:
-
-- Revisar y cerrar el nuevo diagrama UML de clases con los cuatro patrones de diseño.
-- Comprobar la coherencia visual y de navegación de los dos bloques de Penpot.
-- Finalizar el PDF de las pantallas de la interfaz gráfica y sus casos de uso asociados.
-- Completar el manual de usuario con las capturas definitivas.
-- Finalizar el Sprint Review y el Sprint Retrospective del Sprint 2.
-- Completar y unificar el Informe Scrum final.
-- Elaborar los resúmenes detallados de ambos sprints para la exposición.
-- Terminar las diapositivas y el guion de la presentación.
-- Realizar la evaluación interna de los integrantes del equipo.
-
-La finalización del manual de usuario está prevista para los días 12 y 13 de diciembre, mientras que el lunes 14 se dedicará principalmente a la preparación y ensayo de la exposición con todo el equipo.
-
-El objetivo será llegar al 15 de diciembre con todos los artefactos revisados y con todos los integrantes preparados para explicar tanto el funcionamiento de la aplicación como el trabajo realizado durante las tres entregas.
+Al cerrarse el Sprint 2 el 14 de diciembre de 2026, todas las tareas previstas para la tercera entrega y la preparación de la exposición del 15 de diciembre han quedado completadas, revisadas conjuntamente y disponibles en el repositorio del proyecto.
 
 ---
 
 ## 10. Conclusión
 
-El Sprint 2 de la tercera entrega ha permitido continuar y avanzar en el trabajo iniciado durante el primer sprint, completando la documentación de los cuatro patrones de diseño y elaborando una primera versión del nuevo diagrama UML de clases con estos incorporados.
+El Sprint 2 de la tercera entrega ha permitido continuar y avanzar en el trabajo iniciado durante el primer sprint, completando la documentación de los cuatro patrones de diseño y elaborando el nuevo diagrama UML de clases con estos incorporados.
 
-También se ha comunicado la finalización del diseño funcional de los dos bloques de Penpot, lo que nos permite avanzar en la revisión de la interfaz gráfica y en la elaboración del manual de usuario.
+También se completó el diseño funcional y la revisión de los dos bloques de Penpot, junto con el PDF de los casos de uso y el manual de usuario definitivo.
 
 El reparto de responsabilidades y el trabajo en paralelo han permitido aprovechar el tiempo disponible, aunque ha sido necesario mantener una comunicación entre los integrantes debido a las dependencias existentes entre los diferentes artefactos.
 
-El trabajo restante estará centrado en cerrar la documentación, revisar la coherencia de todo lo realizado y preparar la exposición final del proyecto.
+El trabajo realizado durante este segundo sprint, junto con la revisión conjunta de coherencia y el cierre del guion y ensayo de la exposición el 14 de diciembre, permite afrontar la presentación del 15 de diciembre con todo el equipo preparado y con la tercera entrega finalizada.
