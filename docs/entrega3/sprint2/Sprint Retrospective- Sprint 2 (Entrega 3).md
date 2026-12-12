@@ -15,7 +15,7 @@ El objetivo del Sprint 2 de la tercera entrega era finalizar el diseño de la ap
 
 Para ello, se había previsto completar la selección y justificación de los cuatro patrones de diseño, elaborar el nuevo diagrama UML de clases y finalizar los dos bloques de la interfaz gráfica en Penpot.
 
-También se tenía previsto avanzar en el manual de usuario, completar la documentación Scrum y preparar las diapositivas y el guion para la exposición del 15 de diciembre.
+También se tenía previsto completar el manual de usuario, completar la documentación Scrum y preparar las diapositivas y el guion para la exposición del 15 de diciembre.
 
 ---
 
@@ -27,19 +27,19 @@ Las tareas seleccionadas para este sprint y su estado al cierre del mismo son la
 |---|---|---|
 | Selección y documentación de los patrones State y Observer | Loretta Martín | Completada |
 | Selección y documentación de los patrones Strategy y Singleton | Adiel Rodríguez | Completada |
-| Nuevo diagrama UML de clases con los cuatro patrones | Adiel Rodríguez y Loretta Martín | Realizado |
+| Nuevo diagrama UML de clases con los cuatro patrones | Adiel Rodríguez y Loretta Martín | Completado |
 | Finalización del diseño funcional de Penpot (Bloque 1) | Sergio Ruiz Navas con apoyo de Robert Marian Mustafa | Completada  |
 | Finalización del diseño funcional de Penpot (Bloque 2) | Hugo Trujillo con apoyo de Telesforo Romero | Completada |
 | PDF de la interfaz gráfica y casos de uso asociados | Responsables de Penpot | Completada |
-| Manual de usuario | Sandra Rodríguez | En desarrollo |
+| Manual de usuario | Sandra Rodríguez | Completado |
 | Sprint Planning | Telesforo Romero | Completado |
 | Sprint Review | Telesforo Romero | Completado |
-| Sprint Retrospective | Telesforo Romero | Realizándose |
-| Informe Scrum final | Robert Marian Mustafa y Telesforo Romero | En desarrollo |
-| Resumen del Sprint 1 para la exposición | Robert Marian Mustafa | Pendiente de confirmar |
-| Resumen del Sprint 2 para la exposición | Telesforo Romero | Pendiente |
-| Diapositivas y guion de la exposición | Sandra Rodríguez | En desarrollo |
-| Revisión general y ensayo de la exposición | Todo el equipo | Pendiente |
+| Sprint Retrospective | Telesforo Romero | Completado |
+| Informe Scrum final | Robert Marian Mustafa y Telesforo Romero | Completado |
+| Resumen del Sprint 1 para la exposición | Robert Marian Mustafa | Completado |
+| Resumen del Sprint 2 para la exposición | Telesforo Romero | Completado |
+| Diapositivas y guion de la exposición | Sandra Rodríguez | Completado |
+| Revisión general y ensayo de la exposición | Todo el equipo | Completado |
 
 ---
 
@@ -57,7 +57,7 @@ Al igual que en anteriores sprints, hemos tenido que tener en cuenta las depende
 
 Por ello, hemos intentado avanzar en paralelo en aquellas tareas que podían realizarse de manera independiente, mientras que las tareas dependientes se han ido desarrollando a medida que los compañeros compartían sus resultados.
 
-Para realizar el seguimiento del trabajo hemos continuado utilizando GitHub y la comunicación mediante el grupo de WhatsApp, donde hemos compartido los avances, resuelto dudas y planteado posibles mejoras antes del cierre de la entrega.
+Para realizar el seguimiento del trabajo hemos combinado el repositorio de GitHub y el tablero de GitHub Projects con la comunicación mediante el grupo de WhatsApp, donde hemos compartido los avances, resuelto dudas y planteado posibles mejoras antes del cierre de la entrega.
 
 ---
 
@@ -95,7 +95,7 @@ Otra dificultad ha sido la preparación del nuevo diagrama UML de clases para la
 
 Para facilitar su explicación, se ha planteado mostrar primero el diagrama completo y posteriormente centrarnos en cada patrón de diseño por separado.
 
-También hemos comprobado que el estado de los archivos disponibles en GitHub no siempre refleja todo el trabajo que se ha realizado, ya que algunos compañeros han compartido sus avances mediante WhatsApp antes de incorporarlos al repositorio.
+También hemos comprobado que, aunque combinar GitHub, GitHub Projects y WhatsApp agilizó compartir avances rápidos y coordinar revisiones, en algunos momentos el tablero o el repositorio tardaban en reflejar el estado real de las tareas compartidas primero por el grupo.
 
 Esto hace que sea necesario consultar tanto el repositorio como la comunicación interna del equipo para conocer el estado real de algunas tareas.
 
@@ -121,18 +121,14 @@ Por último, teniendo en cuenta las indicaciones del profesor, debemos dar más 
 
 ---
 
-## 7. Propuestas de mejora para el cierre de la entrega
+## 7. Propuestas de mejora y aprendizajes consolidados
 
-Al tratarse del último sprint del proyecto, las propuestas de mejora estarán orientadas principalmente al cierre de la tercera entrega y a la preparación de la exposición.
+Como cierre de esta última entrega del proyecto, las principales mejoras y aprendizajes consolidados por el equipo son: 
 
-Las principales mejoras que proponemos aplicar son:
-
-- Revisar conjuntamente las versiones definitivas de los artefactos antes de incorporarlos a la entrega.
-- Mantener actualizados el repositorio y el estado de las tareas para que todos los integrantes dispongan de la misma información.
-- Facilitar a Sandra las explicaciones y capturas necesarias para completar el manual de usuario, las diapositivas y el guion.
-- Elaborar un resumen detallado de cada sprint, explicando cómo se ha organizado el equipo y qué trabajo ha realizado cada integrante.
-- Preparar una representación del diagrama UML que permita explicar de manera clara cada uno de los cuatro patrones de diseño.
-- Aprovechar el ensayo general para detectar posibles dificultades en las explicaciones y corregir los aspectos necesarios antes del 15 de diciembre.
+- Mantener actualizados el repositorio de GitHub y el tablero de GitHub Projects de forma continua, incluso cuando se comparten borradores previos por WhatsApp.
+- Diferenciar con claridad entre una tarea realizada, una pendiente de revisión conjunta y una completamente terminada.
+- Compartir con mayor antelación la información y las capturas necesarias para el manual de usuario, la documentación Scrum y la exposición.
+- Realizar revisiones conjuntas de coherencia entre todos los artefactos y reservar tiempo suficiente para cerrar el guion y ensayar la exposición final, tal como se llevó a cabo el 14 de diciembre.
 
 Estas propuestas también recogen parte de lo que hemos ido aprendiendo durante las entregas anteriores, especialmente la importancia de mantener una comunicación entre los integrantes y realizar revisiones conjuntas antes de dar por terminado el trabajo.
 
@@ -140,13 +136,9 @@ Estas propuestas también recogen parte de lo que hemos ido aprendiendo durante 
 
 ## 8. Estado final del Sprint
 
-Al finalizar el Sprint 2 se dispone de la documentación de los cuatro patrones de diseño, una versión del nuevo diagrama UML de clases que los incorpora y el diseño funcional de los dos bloques de la interfaz gráfica en Penpot, cuya finalización ha sido comunicada al equipo.
+Al finalizar el Sprint 2 el 14 de diciembre de 2026, todos los artefactos técnicos y documentales de la tercera entrega han quedado completados: los cuatro patrones de diseño, el nuevo diagrama UML de clases, los dos bloques de Penpot, el PDF con las capturas y casos de uso asociados, el manual de usuario, la documentación Scrum del sprint y el Informe Scrum final.
 
-También se ha avanzado en la documentación Scrum de la tercera entrega y en la preparación de las diapositivas y el guion.
-
-Sin embargo, todavía quedan algunos aspectos que deben terminar de revisarse antes del cierre definitivo de la entrega, así como la finalización del manual de usuario, el Informe Scrum final y los resúmenes de ambos sprints para la exposición.
-
-El trabajo restante estará centrado principalmente en la integración y revisión de los artefactos, el cierre de la documentación y la preparación de la exposición.
+Asimismo, entre el 12 y el 14 de diciembre se realizó la revisión conjunta de coherencia entre todos los entregables, se cerró el guion final y se preparó y ensayó la exposición del 15 de diciembre.
 
 El grado de cumplimiento de los objetivos establecidos para este sprint se recoge con mayor detalle en el Sprint Review correspondiente.
 
