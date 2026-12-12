@@ -184,7 +184,7 @@ Las principales dificultades encontradas fueron:
 ### 4.1 Duración
 
 - **Inicio**: 9 de diciembre de 2026
-- **Fin**: 11 de diciembre de 2026
+- **Fin**: 14 de diciembre de 2026
 
 ---
 
@@ -233,9 +233,9 @@ Las tareas correspondientes al Sprint 2 se distribuyeron de la siguiente manera:
 
 Al disponer de una primera base de los diferentes artefactos, no fue necesario modificar de manera importante la organización del equipo. Cada integrante pudo continuar trabajando en la parte que tenía asignada durante el Sprint 1.
 
-Debido al reducido margen de tiempo disponible, se estableció el 11 de diciembre como fecha de cierre interno de los principales artefactos, dejando los días 12 y 13 para la finalización del manual de usuario y la revisión general de la documentación.
+Debido al reducido margen de tiempo disponible, se estableció un cierre escalonado de los artefactos: los primeros días se centraron en los patrones de diseño, el diagrama UML y los bloques de Penpot, reservando los días 12 y 13 de diciembre para completar el manual de usuario con las capturas definitivas, avanzar en la documentación y realizar la revisión conjunta de coherencia.
 
-El 14 de diciembre se reservaría principalmente para realizar el ensayo de la exposición y las últimas correcciones necesarias antes de la presentación del proyecto.
+El 14 de diciembre de cerró el Sprint 2, elaborando el guion final, unificando el Informe Scrum final y realizando la preparación y el ensayo de la exposición de cara a la presentación del 15 de diciembre.
 
 ---
 
@@ -344,7 +344,7 @@ Por otro lado, teniendo en cuenta las indicaciones del profesor durante la expos
 
 Para ello, Sandra solicitó a Robert y Telesforo un resumen detallado de sus respectivos sprints, independiente del Informe Scrum final, en el que se explicara el trabajo realizado por cada integrante, la organización del equipo y las decisiones tomadas durante el desarrollo.
 
-Durante el 11 de diciembre se continuó trabajando en la documentación Scrum, elaborando el Sprint Review y el Sprint Retrospective del segundo sprint y avanzando en el Informe Scrum final.
+Entre el 12 y 14 de diciembre se completó el manual de usuario con las capturas definitivas de Penpot y se realizó una revisión conjunta de todos los artefactos para verificar su coherencia global. Finalmente, el 14 de diciembre se cerró el guion final, se unificó el Informe Scrum final y se preparó y ensayó la exposición del 15 de diciembre.
 
 ---
 
@@ -368,18 +368,18 @@ El estado de las principales tareas al cierre del sprint fue el siguiente:
 | --- | --- |
 | Patrones State y Observer | Completada |
 | Patrones Strategy y Singleton | Completada |
-| Nuevo diagrama UML de clases | Realizado |
+| Nuevo diagrama UML de clases | Completado |
 | Diseño funcional de Penpot (Bloque 1) | Completada |
 | Diseño funcional de Penpot (Bloque 2) | Completada |
 | PDF de la interfaz gráfica y casos de uso asociados | Completada |
-| Manual de usuario | En desarrollo |
+| Manual de usuario | Completado |
 | Sprint Planning | Completado |
 | Sprint Review | Completado |
 | Sprint Retrospective | Completado |
-| Informe Scrum final | En desarrollo al cierre del sprint |
-| Resúmenes Scrum para la exposición | Pendientes de cierre |
-| Diapositivas y guion de la exposición | En desarrollo |
-| Revisión general y ensayo de la exposición | Pendiente |
+| Informe Scrum final | Completado |
+| Resúmenes Scrum para la exposición | Completado |
+| Diapositivas y guion de la exposición | Completado |
+| Revisión general y ensayo de la exposición | Completada |
 
 #### Grado de cumplimiento del Sprint Goal
 
