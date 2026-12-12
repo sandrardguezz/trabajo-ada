@@ -1,10 +1,10 @@
 # Sprint Planning - Sprint 2 (Entrega 3)
 
-**Fecha:** 9 de diciembre de 2026  
-**Proyecto:** TurbineH  
-**Scrum Master:** Sergio Ruiz Navas  
-**Product Owner:** Loretta Martín  
-**Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
+- **Fecha:** 9 de diciembre de 2026  
+- **Proyecto:** TurbineH  
+- **Scrum Master:** Sergio Ruiz Navas  
+- **Product Owner:** Loretta Martín  
+- **Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
 
 ---
 
@@ -61,6 +61,8 @@ Cada integrante irá actualizando el estado de sus tareas a medida que avance en
 GitHub también se utilizará para almacenar los documentos, diagramas y demás artefactos correspondientes a esta tercera entrega, manteniendo un registro de los cambios realizados.
 
 En el caso de la interfaz gráfica, seguiremos utilizando Penpot como herramienta común de diseño para facilitar la colaboración entre los integrantes encargados de los dos bloques.
+
+Para complementar el seguimiento en GitHub y en el tablero de GitHub Projects, también utilizaremos el grupo de WhatsApp para la comunicación diaria, compartir borradores rápidos y coordinar revisiones antes de subir las versiones definitivas al repositorio.
 
 ---
 
@@ -126,6 +128,8 @@ Por su parte, el Product Owner revisará las prioridades y comprobará que los a
 
 Debido al poco margen de tiempo disponible, será importante mantener una comunicación entre todos los integrantes y avisar con antelación si alguna tarea no puede estar terminada en la fecha acordada.
 
+Combinaremos la revisión del tablero de GitHub Projects con la comunicación ágil por Whatsapp para detectar a tiempo dependencias o posibles retrasos en las tareas.
+
 ---
 
 ## 9. Posibles riesgos o bloqueos
@@ -148,9 +152,9 @@ La planificación establecida para los próximos días será la siguiente:
 
 - **9 de diciembre:** cierre funcional de los dos bloques de Penpot y definición de los cuatro patrones de diseño.
 - **10 de diciembre:** primera versión del nuevo diagrama UML de clases y del documento de patrones de diseño. Cada integrante facilitará a Sandra el contenido necesario para preparar la exposición.
-- **11 de diciembre:** cierre de Penpot, revisión estética, finalización del documento de patrones y del diagrama de clases, Informe Scrum final, diapositivas y guion de la exposición.
-- **12 y 13 de diciembre:** finalización del manual de usuario con las capturas definitivas de Penpot y revisión general de la documentación de la entrega.
-- **14 de diciembre:** ensayo de la exposición con todo el equipo y realización de las últimas correcciones que sean necesarias.
+- **11 de diciembre:** cierre de Penpot, revisión estética y finalización del documento de patrones y del diagrama de clases.
+- **12 y 13 de diciembre:** finalización del manual de usuario con las capturas definitivas de Penpot, cierre de la documentación y revisión conjunta de la coherencia de los artefactos.
+- **14 de diciembre:** cierre del Sprint 2, elaboración y cierre del guion final, unificación del Informe Scrum final y preparación y ensayo de la exposición con todo el equipo.
 - **15 de diciembre:** exposición de la tercera entrega.
 
 Al finalizar el sprint realizaremos el Sprint Review para comprobar qué elementos se han completado y en qué medida se ha alcanzado el objetivo establecido.
