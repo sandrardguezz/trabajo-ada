@@ -2,7 +2,7 @@
 
 **Proyecto:** TurbineH  
 **Inicio del Sprint:** 9 de diciembre de 2026  
-**Fin del Sprint:** 11 de diciembre de 2026
+**Fin del Sprint:** 14 de diciembre de 2026
 **Scrum Master:** Sergio Ruiz Navas  
 **Product Owner:** Loretta Martín  
 **Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
@@ -61,7 +61,7 @@ Sandra también solicitó a Sergio y Hugo información más detallada sobre las 
 
 Además, teniendo en cuenta las indicaciones del profesor durante la exposición de la segunda entrega, se solicitó a Robert y Telesforo un resumen detallado de sus respectivos sprints, independiente del Informe Scrum final, para explicar mejor durante la exposición cómo se ha organizado y desarrollado el trabajo del equipo.
 
-Durante el 11 de diciembre se ha continuado con el cierre de la documentación, avanzando también en la elaboración del Informe Scrum final.
+Por último, se ha continuado con el cierre de la documentación, avanzando también en la elaboración del Informe Scrum final.
 
 ---
 
