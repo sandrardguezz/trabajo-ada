@@ -1,11 +1,11 @@
 # Sprint Retrospective - Sprint 2 (Entrega 3)
 
-**Proyecto:** TurbineH  
-**Inicio del Sprint:** 9 de diciembre de 2026  
-**Fin del Sprint:** 11 de diciembre de 2026  
-**Scrum Master:** Sergio Ruiz Navas  
-**Product Owner:** Loretta Martín  
-**Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
+- **Proyecto:** TurbineH  
+- **Inicio del Sprint:** 9 de diciembre de 2026  
+- **Fin del Sprint:** 14 de diciembre de 2026  
+- **Scrum Master:** Sergio Ruiz Navas  
+- **Product Owner:** Loretta Martín  
+- **Equipo:** Robert Marian Mustafa, Loretta Martín, Telesforo Romero, Adiel Rodríguez, Hugo Trujillo, Sandra Rodríguez, Sergio Ruiz Navas
 
 ---
 
