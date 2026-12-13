@@ -478,7 +478,32 @@ A lo largo del sprint también se ha consolidado la importancia de mantener actu
 El trabajo realizado durante este segundo sprint, junto con las bases establecidas durante el primero, la revisión conjunta de coherencia y el cierre del guion y ensayo de la exposición el 14 de diciembre, permitió dar por finalizada la tercera entrega y afrontar con garantías la exposición del 15 de diciembre.
 
 ---
+## 5. Evolución entre Sprint 1 y Sprint 2
 
+Los dos sprints representan dos fases claramente diferenciadas del proyecto, ya que la primera se basa en la estructura base del proyecto (donde se realizan los primeros borradores de la mitad del proyecto) mientras que en el segundo sprint se completan los artefactos entregables del proyecto, manteniendo una coherencia clara entre todos. De una forma más específica:
+
+| **Sprint 1** | **Sprint 2** |
+| --- | --- |
+| 2 primeros patrones de diseño | Finalización de los patrones de diseño |
+| — | Nuevo diagrama UML de clases |
+| Primera mitad de cada bloque de la interfaz gráfica en Penpot | Finalización de los bloques |
+| Estructura base del manual de usuario | Explicación detallada del manual de usuario con las capturas definitivas |
+| — | PDF con los casos de uso asociados |
+| Documentación Scrum Sprint 1 | Documentación Scrum Sprint 2 |
+| — | Informe Scrum Final |
+| — | Guion final de la exposición y presentación de diapositivas |
+
+---
+
+## 6. Gestión del cambio
+
+Durante la tercera entrega del proyecto TurbineH no se produjeron cambios externos en los requisitos del sistema, pero sí fue necesario aplicar ajustes internos de organización, control de versiones y planificación para adaptarnos a las dependencias entre tareas y al tiempo disponible.
+
+- **Control de versiones y subida de artefactos**: Durante el Sprint 1 se decidió mantener en local la estructura base del manual de usuario y posponer su incorporación al repositorio hasta contar con pantallas y capturas más avanzadas. También, a lo largo de la entrega se compartieron borradores previos por WhatsApp antes de subir versiones al repositorio, lo que obligó a reforzar la sincronización entre los archivos de GitHub, el tablero de GitHub Projects y los avances reales del equipo.
+- **Reorganización y priorización de tareas**: Las tareas que no pudieron cerrarse en la primera semana (los dos patrones restantes, el diagrama de clases UML con los cuatro patrones, la segunda mitad de la interfaz gráfica en Penpot y su unificación, y el cierre del manual de usuario) se abordaron de forma prioritaria en el Sprint 2. De igual forma, se mantuvo la decisión de priorizar los entregables obligatorios frente a ampliaciones opcionales como la implementación con IA.
+- **Ajustes en la preparación de la exposición**: A raíz de las observaciones de entregas anteriores y de la complejidad del nuevo diagrama de clases UML con cuatro patrones, se incorporó la tarea de elaborar resúmenes detallados de cada sprint para explicar mejor la organización del equipo y se acordó presentar primero el diagrama completo y después cada patrón por separado. Además, se puso el margen de cierre hasta el 14 de diciembre para completar el manual de usuario con capturas definitivas, realizar la revisión conjunta de coherencia y ensayar la exposición del 15 de diciembre.
+
+---
 
 ## 7. Comunicación y coordinación del equipo
 
