@@ -72,7 +72,7 @@ Para este segundo sprint mantendremos el reparto establecido al comienzo de la t
 
 La asignación de tareas será la siguiente:
 
-- **Loretta Martín:** selección, justificación y documentación de dos patrones de diseño, trabajando junto a Adiel para asegurar la compatibilidad entre los cuatro patrones.
+- **Loretta Martín:** selección, justificación y documentación final de dos patrones de diseño, trabajando junto a Adiel para asegurar la compatibilidad entre los cuatro patrones.
 - **Adiel Rodríguez:** selección y justificación de otros dos patrones de diseño, elaboración del nuevo diagrama UML de clases y unificación del documento de patrones junto a Loretta.
 - **Sergio Ruiz Navas:** finalización del primer bloque de la interfaz gráfica en Penpot, correspondiente al acceso, inicio, dashboard, clientes y contactos.
 - **Hugo Trujillo:** finalización del segundo bloque de la interfaz gráfica en Penpot, correspondiente a acuerdos, suscripciones, facturas, pagos, comunicaciones y configuración.
