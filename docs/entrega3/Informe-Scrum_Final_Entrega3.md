@@ -480,3 +480,76 @@ El trabajo realizado durante este segundo sprint, junto con las bases establecid
 ---
 
 
+## 7. Comunicación y coordinación del equipo
+
+La comunicación y coordinación entre los integrantes del equipo ha sido fundamental durante esta tercera entrega, especialmente debido a las dependencias existentes entre los diferentes artefactos y al reducido margen de tiempo disponible para realizarlos.
+
+Aunque cada integrante tenía una responsabilidad asignada, se ha mantenido una colaboración entre los compañeros cuyas tareas estaban relacionadas. Loretta y Adiel se han coordinado para seleccionar los cuatro patrones de diseño e incorporarlos al nuevo diagrama de clases, mientras que Sergio y Hugo, con el apoyo de Robert y Telesforo respectivamente, han trabajado en los dos bloques de Penpot, manteniendo una estructura visual y de navegación común.
+
+También ha sido importante la coordinación con Sandra, ya que la elaboración del manual de usuario y la preparación de la exposición dependían directamente del trabajo realizado por los demás compañeros. Para facilitar esta tarea, se han ido compartiendo los avances, diagramas, capturas y explicaciones de las diferentes funcionalidades de la aplicación.
+
+Por otra parte, Robert y Telesforo se han repartido la elaboración de la documentación Scrum de ambos sprints, manteniendo una estructura común para su posterior unificación en el Informe Scrum final.
+
+Para realizar el seguimiento del trabajo hemos combinado el uso del repositorio de GitHub y el tablero de GitHub Projects con la comunicación mediante el grupo de WhatsApp. Esto nos ha permitido compartir avances, resolver dudas y plantear posibles modificaciones antes de incorporar las versiones definitivas al repositorio.
+
+Sin embargo, también hemos comprobado que es importante mantener actualizado el estado de las tareas en GitHub Projects y los archivos del repositorio, ya que en algunas ocasiones el trabajo compartido mediante WhatsApp estaba más avanzado de lo que reflejaban estas herramientas.
+
+En general, la comunicación entre los integrantes ha permitido mantener el reparto de responsabilidades establecido inicialmente, gestionar las dependencias entre las tareas y adaptar el trabajo a las necesidades que han ido apareciendo durante la entrega.
+
+---
+
+## 8. Herramientas utilizadas
+
+Para el desarrollo, gestión y documentación de esta tercera entrega del proyecto TurbineH, el equipo se ha apoyado principalmente en las siguientes herramientas:
+
+* **GitHub:** Utilizado como repositorio centralizado para almacenar los documentos de los patrones de diseño, los diagramas, los archivos de Penpot y la documentación Scrum, manteniendo un registro de los cambios realizados durante la entrega.
+* **GitHub Projects:** Empleado como tablero para organizar el trabajo, asignar responsabilidades y realizar un seguimiento visual del estado de las diferentes tareas a lo largo de los dos sprints.
+* **PlantUML:** Herramienta utilizada para elaborar el nuevo diagrama UML de clases, tomando como referencia el realizado durante la segunda entrega e incorporando las clases, interfaces y relaciones correspondientes a los cuatro patrones de diseño seleccionados.
+* **Penpot:** Herramienta utilizada para diseñar la interfaz gráfica de la aplicación. Ha permitido trabajar en paralelo en los dos bloques funcionales, representar las diferentes pantallas del sistema y establecer los flujos de navegación entre ellas. También ha servido como base para obtener las capturas necesarias para el manual de usuario.
+* **WhatsApp:** Utilizado como medio de comunicación entre los integrantes del equipo para compartir avances, resolver dudas, coordinar tareas dependientes y organizar la preparación de la exposición.
+
+El uso combinado de estas herramientas nos ha permitido avanzar de manera paralela en los diferentes artefactos, mantener organizada la documentación y facilitar la comunicación y revisión del trabajo entre los integrantes del equipo.
+
+---
+
+## 9. Resultado Global
+
+El trabajo desarrollado durante los dos sprints de la tercera entrega ha permitido ampliar el diseño del sistema TurbineH a partir de los requisitos, casos de uso y modelos realizados durante las dos entregas anteriores.
+
+Mediante la incorporación de los patrones de diseño se ha buscado mejorar la estructura interna de la aplicación, facilitando su mantenimiento y posibles ampliaciones futuras. Por otra parte, el diseño de la interfaz gráfica en Penpot ha permitido representar de manera visual las funcionalidades del sistema y la forma en la que los usuarios interactuarían con la aplicación.
+
+Como resultado de esta tercera entrega, los principales entregables son:
+
+* Documentación y justificación de los cuatro patrones de diseño: State, Observer, Strategy y Singleton.
+* Nuevo diagrama UML de clases con los cuatro patrones de diseño incorporados.
+* Diseño de la interfaz gráfica en Penpot, dividido en dos bloques funcionales.
+* PDF con las capturas de la interfaz gráfica y sus casos de uso asociados.
+* Manual de usuario con las instrucciones de uso de las principales funcionalidades de la aplicación y sus capturas correspondientes.
+* Documentación Scrum de ambos sprints: Sprint Planning, Sprint Review y Sprint Retrospective.
+* Informe Scrum final de la tercera entrega.
+* Resúmenes detallados de ambos sprints para la exposición.
+* Material para la exposición final (presentación de diapositivas y guion).
+
+A diferencia de las entregas anteriores, en las que nos centramos principalmente en el análisis y modelado del sistema, esta tercera entrega nos ha permitido acercarnos más a la visión que tendría el usuario de la aplicación, representando gráficamente las funcionalidades definidas desde el comienzo del proyecto.
+
+Más allá de los artefactos realizados, el desarrollo del trabajo durante los dos sprints nos ha permitido aplicar los aprendizajes obtenidos en las anteriores entregas, mejorar la coordinación entre los integrantes y organizar las tareas teniendo en cuenta las dependencias existentes entre ellas.
+
+---
+
+## 10. Conclusión
+
+La utilización de Scrum durante esta tercera entrega nos ha permitido organizar el trabajo de forma progresiva, distribuir las responsabilidades entre los integrantes del equipo y adaptar la planificación a las necesidades que han ido apareciendo durante el desarrollo del proyecto.
+
+El Sprint 1 sirvió para establecer las bases de los diferentes artefactos, realizar la selección inicial de los primeros patrones de diseño, comenzar el desarrollo de los dos bloques de la interfaz gráfica en Penpot y preparar la estructura del manual de usuario. También se estableció una nueva rotación de roles, pasando Sergio Ruiz Navas a desempeñar el rol de Scrum Master y Loretta Martín el de Product Owner.
+
+Durante el Sprint 2 se continuó con el trabajo iniciado anteriormente, completando la documentación de los cuatro patrones de diseño, elaborando el nuevo diagrama UML de clases y finalizando el diseño funcional de los dos bloques de Penpot. A partir de estos artefactos se ha trabajado en el cierre del manual de usuario, la documentación Scrum y la preparación de la exposición final.
+
+Uno de los aspectos más importantes de esta tercera entrega ha sido aplicar lo aprendido durante las anteriores. En la segunda entrega encontramos problemas de coherencia entre los diferentes diagramas al trabajar sobre modelos que todavía no estaban completamente definidos. Por ello, en esta ocasión hemos tenido en cuenta desde el comienzo las dependencias entre las tareas, estableciendo un orden de trabajo que permitiera reducir posibles modificaciones posteriores.
+
+También hemos aprendido la importancia de mantener actualizado el repositorio, compartir los avances con el resto del equipo y facilitar con suficiente antelación la información necesaria para aquellos compañeros cuyo trabajo depende de otros artefactos.
+
+A lo largo de las tres entregas, Scrum nos ha permitido evolucionar tanto en el desarrollo del proyecto como en nuestra forma de trabajar. En la primera entrega nos centramos en analizar los requisitos y definir los casos de uso; en la segunda, en elaborar los modelos estructurales y de comportamiento; y en la tercera, en mejorar el diseño mediante la incorporación de patrones y representar visualmente el funcionamiento de la aplicación.
+
+La principal aportación de esta metodología no ha sido únicamente dividir el trabajo entre los integrantes del equipo, sino permitirnos establecer objetivos comunes, revisar los resultados obtenidos, detectar dificultades y aplicar mejoras de manera progresiva durante los diferentes sprints.
+
+De este modo, el trabajo realizado a lo largo de las tres entregas nos ha permitido evolucionar desde el análisis inicial de las necesidades del cliente hasta un diseño estructural, funcional y visual de la aplicación TurbineH, ofreciendo una visión clara y organizada del sistema y de sus principales funcionalidades.
