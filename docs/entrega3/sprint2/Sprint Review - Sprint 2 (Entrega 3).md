@@ -41,7 +41,7 @@ Por su parte, Sandra continuaría con el manual de usuario y la preparación de 
 
 Durante el desarrollo del sprint se avanzó en los principales artefactos técnicos de la entrega.
 
-El 10 de diciembre, Hugo comunicó al resto del equipo que Sergio y él habían terminado el diseño de los dos bloques de Penpot. Posteriormente, Sergio incorporó al repositorio el archivo correspondiente al primer bloque y compartió con el equipo un PDF para que todos pudiéramos revisar el trabajo realizado.
+El 10 de diciembre, Hugo comunicó al resto del equipo que Sergio y él habían terminado el diseño de los dos bloques de Penpot. Posteriormente, Sergio incorporó al repositorio el archivo correspondiente a la interfaz y compartió con el equipo un PDF para que todos pudiéramos revisar el trabajo realizado.
 
 Por otro lado, Loretta había terminado la documentación de sus dos patrones de diseño, State y Observer, mientras que Adiel completó la documentación de Strategy y Singleton durante ese mismo día.
 
@@ -90,7 +90,7 @@ Respecto a Penpot, se ha completado y revisado el diseño funcional y la coheren
 
 ## 4. Revisión conjunta y cierre final
 
-Las revisiones sobre el nuevo diagrama UML de clases, la coherencia visual y de navegación entre ambos bloques de Penpot, el PDF de casos de uso asociados, el manual de usuario y la documentación Scrum se completaron de forma conjunta antes del cierre del 14 de diciembre de 2026.
+Las revisiones sobre el nuevo diagrama UML de clases, la coherencia visual y de navegación entre ambos bloques de Penpot, el PDF de casos de uso asociados, el manual de usuario y la documentación Scrum se completaron de forma conjunta antes del cierre del 14 de diciembre.
 
 Con ello se verificó que todos los artefactos mantienen coherencia con los requisitos y modelos de las entregas anteriores y que las versiones definitivas están disponibles en el repositorio de GitHub.
 
@@ -114,7 +114,7 @@ Estos resúmenes se realizaron de forma independiente al Informe Scrum final, ya
 
 ## 6. Revisión del Sprint Goal
 
-Al cierre del 14 de diciembre de 2026, el objetivo principal del Sprint 2 se ha alcanzado al 100%.
+Al cierre del sprint, el objetivo principal de este se ha alcanzado al 100%.
 
 Se ha completado tanto el desarrollo técnico (los cuatro patrones de diseño, el nuevo diagrama UML de clases y los dos bloques unificados de la interfaz gráfica en Penpot junto con su PDF de casos de uso) como la parte documental y de presentación (manual de usuario con capturas definitivas, documentación Scrum completa, Informe Scrum final, guion final y ensayo general de la exposición). Todos los artefactos han sido revisados conjuntamente para garantizar su coherencia global antes de la exposición del 15 de diciembre. 
 
@@ -152,7 +152,7 @@ Por último, aunque combinar GitHub, GitHub Projects y WhatsApp facilitó compar
 
 ## 9. Cierre de la entrega
 
-Al cerrarse el Sprint 2 el 14 de diciembre de 2026, todas las tareas previstas para la tercera entrega y la preparación de la exposición del 15 de diciembre han quedado completadas, revisadas conjuntamente y disponibles en el repositorio del proyecto.
+Al cerrarse el Sprint 2 el 14 de diciembre, todas las tareas previstas para la tercera entrega y la preparación de la exposición del 15 de diciembre han quedado completadas, revisadas conjuntamente y disponibles en el repositorio del proyecto.
 
 ---
 
